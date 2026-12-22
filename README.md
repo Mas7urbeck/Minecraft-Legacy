@@ -1,2 +1,3 @@
 # Minecraft-Legacy
 Minecraft(1.12.2) with mini games and split screen. Built with Rust
+I DO NOT PROVIDE GAME ASSETS ON THIS GITHUB REPOSITORY. YOU CAN FIND THEM IN OTHER PLACES STARTING WITH THE LETTER T.
